@@ -27,19 +27,3 @@ app.listen(PORT,()=>{
 // 	target: "http://localhost:4002/auth",
 // 	changeOrigin: true,
 // }))
-
-
-app.use("/cls", createProxyMiddleware({
-	target: "http://localhost:4002/cls", 
-	changeOrigin: true
-}))
-
-app.use("/auth", createProxyMiddleware({
-	target: "http://localhost:4003/auth", 
-	changeOrigin: true
-}))
-
-app.use("/au", createProxyMiddleware({
-	target: "http://localhost:4004/au", 
-	changeOrigin: true
-}))
